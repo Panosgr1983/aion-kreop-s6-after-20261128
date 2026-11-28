@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="el"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ - Κρεοπωλείο</title>
+<meta name="description" content="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ, Κρεοπωλείο - Λαμπρινή, Γαλάτσι.">
+<meta name="theme-color" content="#0F0F10">
+<meta property="og:title" content="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ - Κρεοπωλείο">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%237A1F1F'/><text x='32' y='45' font-size='30' text-anchor='middle' fill='%23F5F1EA'>Κ</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ","address":{"@type":"PostalAddress","streetAddress":"Λαμπρινή, Γαλάτσι","addressCountry":"GR"}}</script>
+<style>
+:root{--ink:#0F0F10;--paper:#F5F1EA;--accent:#7A1F1F;--accent2:#B8925A;--soft:#1A1A1C;--line:color-mix(in srgb,var(--ink) 15%,transparent)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.98;margin:0;font-weight:600}
+h1{font-size:clamp(2.6rem,6.2vw,5rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.9rem)}
+h3{font-size:1rem;letter-spacing:.04em}
+p{margin:0}
+.wrap{width:min(1240px,94vw);margin:0 auto}
+
+/* ── S6 NAV: centred wordmark bar, full width ── */
+.topbar{background:var(--ink);color:var(--paper)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.topbar a{color:var(--paper);text-decoration:none;opacity:.85}
+.topbar a:hover{opacity:1}
+.mainbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.mainbar-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.wordmark{font-family:'Bebas Neue',Impact,sans-serif;text-transform:uppercase;font-size:1.5rem;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+.cats{display:flex;gap:20px;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.cats a{color:color-mix(in srgb,var(--ink) 72%,transparent);text-decoration:none}
+.cats a:hover{color:var(--accent)}
+
+/* ── S6 HERO: full-bleed photo, title BELOW it in a belt ── */
+.bleed{width:100%;height:min(62svh,560px);overflow:hidden;position:relative}
+.bleed img{width:100%;height:100%;object-fit:cover}
+.belt{background:var(--accent);color:var(--paper);padding:26px 0;margin-top:-1px}
+.belt-in{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.belt h1{font-size:clamp(2.1rem,5vw,4rem)}
+.belt .sub{font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;opacity:.9;margin-bottom:10px;display:block}
+.belt .right{text-align:right;font-size:.9rem}
+.belt .right a{display:inline-block;margin-top:8px;background:var(--paper);color:var(--accent);text-decoration:none;padding:11px 20px;font-weight:600;text-transform:uppercase;font-size:.78rem;letter-spacing:.1em}
+
+/* ── S6 CATALOG: the main screen ── */
+.catalog{padding:64px 0 40px}
+.cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:0}
+.cat-head h2{font-size:1.4rem}
+.cat-head span{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);border-left:1px solid var(--line)}
+.tile{position:relative;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:0;aspect-ratio:1;overflow:hidden}
+.tile.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.tile:hover img{transform:scale(1.06)}
+.tile-cap{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;background:linear-gradient(transparent,color-mix(in srgb,var(--ink) 78%,transparent));color:var(--paper);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+.tile.big .tile-cap{padding:16px 18px;font-size:.82rem}
+
+/* ── S6 info belt ── */
+.info{background:var(--ink);color:var(--paper);padding:26px 0}
+.info-in{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;font-size:.84rem}
+.info-in strong{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
+
+/* ── S6 services as horizontal strips ── */
+.strips{padding:64px 0}
+.strip{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:22px;align-items:start;padding:22px 0;border-top:1px solid var(--line)}
+.strip:last-child{border-bottom:1px solid var(--line)}
+.strip .n{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.5rem;color:var(--accent2);line-height:1}
+.strip h3{margin:0}
+.strip p{font-size:.92rem;color:color-mix(in srgb,var(--ink) 72%,transparent)}
+
+/* ── S6 steps as numbered blocks ── */
+.steprow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--soft);margin:0 0 0}
+.step{padding:36px 28px}
+.step+.step{border-left:1px solid var(--line)}
+.step .n{font-family:'Bebas Neue',Impact,sans-serif;font-size:2.4rem;color:var(--accent);line-height:1;display:block;margin-bottom:12px}
+.step h3{margin-bottom:8px}
+.step p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 70%,transparent)}
+
+/* ── S6 contact ── */
+.contact{padding:70px 0;border-top:2px solid var(--ink)}
+.contact-in{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.contact h2{margin-bottom:18px}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;font-size:.94rem;margin-top:8px}
+.dl dt{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);padding-top:3px}
+.dl dd{margin:0}
+.dl a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
+footer{background:var(--ink);color:color-mix(in srgb,var(--paper) 70%,transparent);padding:22px 0;font-size:.76rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--accent2);text-decoration:none}
+
+@media(max-width:900px){
+  .cats{display:none}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .tile.big{grid-column:span 3;grid-row:auto;aspect-ratio:16/10}
+  .info-in{grid-template-columns:1fr;gap:14px}
+  .strip{grid-template-columns:44px 1fr;gap:12px}
+  .strip p{grid-column:2}
+  .steprow{grid-template-columns:1fr}
+  .step+.step{border-left:0;border-top:1px solid var(--line)}
+  .contact-in{grid-template-columns:1fr;gap:28px}
+  .belt-in{flex-direction:column;align-items:flex-start;gap:16px}
+  .belt .right{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head><body>
+
+<div class="topbar"><div class="wrap topbar-in">
+  <span>Κρεοπωλείο</span>
+  <span>Λαμπρινή, Γαλάτσι</span>
+  <span></span>
+</div></div>
+
+<div class="mainbar"><div class="wrap mainbar-in">
+  <a class="wordmark" href="#">ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ</a>
+  <div class="cats">
+    <a href="#katalogos">Κατάλογος</a>
+    <a href="#ypiresies">Υπηρεσίες</a>
+    <a href="#diadikasia">Διαδικασία</a>
+    <a href="#epikoinonia">Επικοινωνία</a>
+  </div>
+</div></div>
+
+<div class="bleed" data-hero-catalog><img src="img/s6-1.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ" loading="eager"></div>
+<div class="belt"><div class="wrap belt-in">
+  <div>
+    <span class="sub">Κρεοπωλείο · Λαμπρινή</span>
+    <h1>ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ,Γαλάτσι</h1>
+  </div>
+  <div class="right">
+    Κρεοπωλείο στο Γαλάτσι. Επικοινωνήστε για πληροφορίες και ραντεβού.
+    
+  </div>
+</div></div>
+
+<section class="catalog" id="katalogos"><div class="wrap">
+  <div class="cat-head"><h2>Ο κατάλογος</h2><span>9 φωτογραφίες</span></div>
+  <div class="grid">
+    <div class="tile big"><img src="img/s6-2.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 1" loading="eager"><span class="tile-cap">Καθημερινή λειτουργία</span></div><div class="tile"><img src="img/s6-3.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 2" loading="eager"><span class="tile-cap">Τηλεφωνικές παραγγελίες</span></div><div class="tile"><img src="img/s6-4.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 3" loading="lazy"><span class="tile-cap">Προϊόντα ημέρας</span></div><div class="tile"><img src="img/s6-5.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 4" loading="lazy"><span class="tile-cap">Παραγγελίες για ομάδες</span></div><div class="tile"><img src="img/s6-6.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 5" loading="lazy"><span class="tile-cap">Πληροφορίες ωραρίου</span></div><div class="tile"><img src="img/s6-7.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 6" loading="lazy"><span class="tile-cap">Επικοινωνία</span></div><div class="tile"><img src="img/s6-8.jpeg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 7" loading="lazy"><span class="tile-cap">Καθημερινή λειτουργία</span></div><div class="tile"><img src="img/s6-9.jpg" alt="ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ 8" loading="lazy"><span class="tile-cap">Τηλεφωνικές παραγγελίες</span></div>
+  </div>
+</div></section>
+
+<div class="info"><div class="wrap info-in">
+  <div><strong>Διεύθυνση</strong>Λαμπρινή, Γαλάτσι</div>
+  <div><strong>Τηλέφωνο</strong>—</div>
+  <div><strong>Ωράριο</strong>Καλέστε για ωράριο</div>
+</div></div>
+
+<section class="strips" id="ypiresies"><div class="wrap">
+  <h2 style="margin-bottom:28px">Υπηρεσίες</h2>
+  <div class="strip"><span class="n">01</span><h3>Καθημερινή λειτουργία</h3><p>Κατόπιν συνεννόησης.</p></div><div class="strip"><span class="n">02</span><h3>Τηλεφωνικές παραγγελίες</h3><p>Κατόπιν συνεννόησης.</p></div><div class="strip"><span class="n">03</span><h3>Προϊόντα ημέρας</h3><p>Κατόπιν συνεννόησης.</p></div><div class="strip"><span class="n">04</span><h3>Παραγγελίες για ομάδες</h3><p>Κατόπιν συνεννόησης.</p></div><div class="strip"><span class="n">05</span><h3>Πληροφορίες ωραρίου</h3><p>Κατόπιν συνεννόησης.</p></div><div class="strip"><span class="n">06</span><h3>Επικοινωνία</h3><p>Κατόπιν συνεννόησης.</p></div>
+</div></section>
+
+<div class="steprow" id="diadikasia">
+  <div class="step"><span class="n">01</span><h3>Τηλεφωνική επικοινωνία</h3><p>Σύντομη, οργανωμένη διαδικασία.</p></div><div class="step"><span class="n">02</span><h3>Επιλογή</h3><p>Σύντομη, οργανωμένη διαδικασία.</p></div><div class="step"><span class="n">03</span><h3>Παραγγελία</h3><p>Σύντομη, οργανωμένη διαδικασία.</p></div>
+</div>
+
+<section class="contact" id="epikoinonia"><div class="wrap contact-in">
+  <div>
+    <h2>Επικοινωνία</h2>
+    <p style="margin-top:12px;font-size:.95rem;color:color-mix(in srgb,var(--ink) 74%,transparent)">ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ — Κρεοπωλείο, Λαμπρινή. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p>
+  </div>
+  <dl class="dl">
+    <dt>Διεύθυνση</dt><dd>Λαμπρινή, Γαλάτσι</dd>
+    
+    
+    <dt>Χάρτης</dt><dd><a href="https://www.google.com/maps/search/%CE%9A%CE%A1%CE%95%CE%9F%CE%A0%CE%A9%CE%9B%CE%95%CE%99%CE%9F%20%CE%99%CE%9F%CE%A1%CE%94%CE%91%CE%9D%CE%97%CE%A3%20%CE%9B%CE%B1%CE%BC%CF%80%CF%81%CE%B9%CE%BD%CE%AE%2C%20%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9" target="_blank" rel="nofollow noopener">Άνοιγμα στους χάρτες</a></dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>ΚΡΕΟΠΩΛΕΙΟ ΙΟΡΔΑΝΗΣ · Κρεοπωλείο</span>
+  <span>Demo — <a href="https://aionweb.gr" rel="noopener">AION Web Solutions</a></span>
+</div></footer>
+</body></html>
